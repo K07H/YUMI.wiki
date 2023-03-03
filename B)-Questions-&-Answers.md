@@ -20,7 +20,7 @@ You can also get it here: https://modapi.survivetheforest.net/sotf/ <br>
 If the mod is made for BepInEx it will be compatible with YUMI (you can check on mods description pages if it mentions BepInEx or not).<br>
 You can get such mods from any platform (like NexusMods.com, Thunderstore.io or even Github.com).<br>
 _For "Sons Of The Forest" there is a list available here: https://modapi.survivetheforest.net/sotf/_ <br>
-_For "Subnautica" and "Below Zero" almost 100% of the mods are made for BepInEx so they are compatible with YUMI._<br>
+_For "Subnautica" and "Below Zero" almost 100% of the mods are made for BepInEx, so they are compatible with YUMI._<br>
 _If the mod is made for BepInEx but is not recognised by YUMI it probably just needs some folder reorganising (join the Discord and you will get some help to load it with YUMI)._<br>
 <br>
 
