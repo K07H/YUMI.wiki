@@ -29,7 +29,7 @@ Just extract the archive.<br>
 <br>
 
 ## How to update my version of YUMI?
-Simply download the new version and extract it somewhere. Then if you have some files called "YUMI_Config.txt" or "YUMI_Themes.txt" in your old YUMI folder you can move them inside the new YUMI folder (this is optional, it only allows you to keep your configuration and themes). Then delete your old YUMI folder.<br>
+Download the new version and extract it somewhere. Then if you have some files called "YUMI_Config.txt" or "YUMI_Themes.txt" in your old YUMI folder you can move them inside the new YUMI folder (this is optional, it only allows you to keep your configuration and themes). Then delete your old YUMI folder.<br>
 <br>
 
 ## How to launch YUMI?
