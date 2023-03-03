@@ -1,0 +1,48 @@
+# Question & Answers
+
+
+## Why using YUMI?
+* It allows you to mod Unity games very easily.
+* It's cross-platform: works on Windows, Proton, Wine and most Unix systems (Linux, macOS, SteamOS...).
+* It's lightweight.
+* It's fast (written in C and C++).
+* It only uses a very tiny amount of RAM and CPU resources.
+* It's free software.
+* It's open source (GPL).
+* It's well maintained (powered by Qt - https://qt.io).
+
+## Where can I download YUMI?
+Here: https://github.com/K07H/YUMI/releases/latest <br>
+You can also get it here: https://modapi.survivetheforest.net/sotf/ <br>
+<br>
+
+## Where can I download mods compatible with YUMI?
+If the mod is made for BepInEx it will be compatible with YUMI (you can check on mods description pages if it mentions BepInEx or not).<br>
+You can get such mods from any platform (like NexusMods.com, Thunderstore.io or even Github.com).<br>
+_For "Sons Of The Forest" there is a list available here: https://modapi.survivetheforest.net/sotf/_ <br>
+_For "Subnautica" and "Below Zero" almost 100% of the mods are made for BepInEx so they are compatible with YUMI._<br>
+_If the mod is made for BepInEx but is not recognised by YUMI it probably just needs some folder reorganising (join the Discord and you will get some help to load it with YUMI)._<br>
+<br>
+
+## How to install YUMI?
+Just extract the archive.<br>
+<br>
+
+## How to update my version of YUMI?
+Simply download the new version and extract it somewhere. Then if you have some files called "YUMI_Config.txt" or "YUMI_Themes.txt" in your old YUMI folder you can move them inside the new YUMI folder (this is optional, it only allows you to keep your configuration and themes). Then delete your old YUMI folder.<br>
+<br>
+
+## How do I add mods to my game?
+Add the game in YUMI ("YUMI"->"Add a game"), then copy the mod archive or the mod folder inside the folder called "mods" (it is inside YUMI's folder). If the mod is supported by YUMI it will automatically show up in YUMI.<br>
+<br>
+
+## Is it required to have YUMI running in the background when playing a game?
+No. YUMI is only needed when installing new mods or disabling/removing existing mods.<br>
+<br>
+
+## Is it required to start YUMI before playing a game?
+No. YUMI is only needed when installing new mods or disabling/removing existing mods.<br>
+<br><br>
+
+
+_This list will be adjusted over time. To be continued..._
