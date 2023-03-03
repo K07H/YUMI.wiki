@@ -6,6 +6,8 @@ If you want to package your BepInEx mod for YUMI, simply follow these steps:
 
 2) Create 3 folders in your mod folder: "config", "patchers" and "plugins". These folders will contain your mod files.
 
+![Folder preview](http://osubmarin.fr/yumi/imgs/MyMod_preview.png)
+
 _Note: If your mod does not have config files you don't need to create a "config" folder. Same for "patchers" (if your mod does not have patcher DLLs you don't need to create the "patchers" folder), and same for "plugins"._
 <br><br>
 
