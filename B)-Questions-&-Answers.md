@@ -39,7 +39,7 @@ _If you are on Linux or MacOS or SteamOS, the executable is called "**YUMI-x86_6
 <br>
 
 ## How do I add mods to my game?
-Add the game in YUMI ("YUMI"->"Add a game"), then copy the mod archive or the mod folder inside the folder called "mods" (it is inside YUMI's folder). If the mod is supported by YUMI it will automatically show up in YUMI.<br>
+Add the game in YUMI ("YUMI"->"Add a game") if you did not already, then copy the mod archive or folder inside the folder called "mods" (it is inside YUMI's folder). If the mod is supported by YUMI it will automatically show up in YUMI.<br>
 <br>
 
 ## Is it required to have YUMI running in the background when playing a game?
