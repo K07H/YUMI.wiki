@@ -9,7 +9,7 @@ If you want to package your BepInEx mod for YUMI, simply follow these steps:
 _Note: If your mod does not have config files you don't need to create a "config" folder. Same for "patchers" (if your mod does not have patcher DLLs you don't need to create the "patchers" folder), and same for "plugins"._
 <br><br>
 
-3) Optional: You can add a file called "mod_info.txt" and add the exact name of the game folder inside that file. This allows YUMI to automatically install the mod for that game instead of asking for which game it is made. _(For example if you are modding Sons of the Forest you add "Sons Of The Forest" inside "mod_info.txt)_
+3) Optional: You can add a file called "mod_info.txt" and add the exact name of the game folder inside that file. This allows YUMI to automatically install the mod for that game instead of asking for which game it is made. _(For example if you are modding Sons of the Forest you add "Sons Of The Forest" inside "mod_info.txt")_
 <br><br>
 
 4) Create a .zip archive of your mod folder _(with the example above the .zip archive would be called "MyMod.zip")_.
