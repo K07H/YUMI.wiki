@@ -7,9 +7,10 @@
 * It's lightweight.
 * It's fast (written in C and C++).
 * It only uses a very tiny amount of RAM and CPU resources.
+* It's multi-language (actually supports English and French but anyone can add new languages).
 * It's free software.
 * It's open source (GPL).
-* It's well maintained (powered by Qt - https://qt.io).
+* It's well maintained ([https://qt.io](powered by Qt)).
 
 ## Where can I download YUMI?
 Here: https://github.com/K07H/YUMI/releases/latest <br>
