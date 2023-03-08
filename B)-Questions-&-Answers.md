@@ -50,5 +50,14 @@ No. YUMI is only needed when installing new mods or disabling/removing existing 
 No. YUMI is only needed when installing new mods or disabling/removing existing mods.<br>
 <br><br>
 
+## How can I add a new language?
+1. Download the language file here: https://raw.githubusercontent.com/K07H/YUMI/main/YUMI/YUMI_Lang_fr.ts
+2. Download Qt Linguist standalone here: https://github.com/lelegard/qtlinguist-installers/releases/download/v5.12.0/QtLinguist-Standalone-5.12.0.zip
+3. Extract Qt Linguist archive, and launch **linguist.exe** (it is in the "bin" folder).
+4. In Qt Linguist, click on "File"->"Open" and select the language file.
+5. You can now edit language strings and save the language file when translation is complete.
+![Translation example](https://osubmarin.fr/yumi/imgs/TranslateYUMI.png)
+6. You can send your language file to me and I will add it in next YUMI release.
 
+<br><br><br>
 _This list will be adjusted over time. To be continued..._
