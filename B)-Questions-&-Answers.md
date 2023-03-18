@@ -49,7 +49,7 @@ No. YUMI is only needed when installing new mods or disabling/removing existing 
 
 ## Is it required to start YUMI before playing a game?
 No. YUMI is only needed when installing new mods or disabling/removing existing mods.<br>
-<br><br>
+<br>
 
 ## How can I add a new language?
 1. Download the language file here: https://raw.githubusercontent.com/K07H/YUMI/main/YUMI/YUMI_Lang_fr.ts
