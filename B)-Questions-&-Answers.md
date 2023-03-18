@@ -11,6 +11,7 @@
 * It's free software.
 * It's open source (GPL).
 * It's well maintained ([powered by Qt](https://qt.io)).
+<br>
 
 ## Where can I download YUMI?
 Here: https://github.com/K07H/YUMI/releases/latest <br>
