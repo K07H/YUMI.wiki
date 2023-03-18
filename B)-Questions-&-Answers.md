@@ -7,7 +7,7 @@
 * It's lightweight.
 * It's fast (written in C and C++).
 * It only uses a very tiny amount of RAM and CPU resources.
-* It's multi-language (actually supports English and French but anyone can add new languages).
+* It's multi-language (actually supports English, French and Turkish but anyone can add new languages, see "How can I add a new language?" below).
 * It's free software.
 * It's open source (GPL).
 * It's well maintained ([powered by Qt](https://qt.io)).
