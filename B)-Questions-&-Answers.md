@@ -62,4 +62,4 @@ No. YUMI is only needed when installing new mods or disabling/removing existing 
 6. You can send your language file to me and I will add it in next YUMI release.
 
 <br><br><br>
-_This list will be adjusted over time. To be continued..._
+_This Q&A list will be improved over time. To be continued..._
