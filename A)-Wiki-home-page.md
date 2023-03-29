@@ -8,7 +8,7 @@ It uses [Qt library](https://www.qt.io/) for rendering and [BepInEx library](htt
 It supports Windows, Proton, Wine, and most Unix systems (Linux, MacOS, SteamOS, ...).<br>
 <br><br>
 
-**Current version:** 1.0.2<br>
+**Current version:** 1.0.4<br>
 **Author:** OSubMarin <[contact@osubmarin.com](mailto:contact@osubmarin.com)><br>
 **Contributors:** Fuat (also known as K8)<br>
 **ModAPI Discord server:** [https://discord.gg/VAMuXyd](https://discord.gg/VAMuXyd)<br>
