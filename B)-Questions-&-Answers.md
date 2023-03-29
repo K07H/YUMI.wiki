@@ -11,7 +11,7 @@
 * It's free software.
 * It's open source (GPL).
 * It's well maintained ([powered by Qt](https://qt.io)).
-* It only has 1 dependency: Qt (no need to learn any other library).
+* It only has 1 dependency to compile: Qt (no need to learn any other library). Plus BepInEx as soft-dependency (not required to compile).
 
 
 ## Where can I download YUMI?
