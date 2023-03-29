@@ -11,6 +11,7 @@
 * It's free software.
 * It's open source (GPL).
 * It's well maintained ([powered by Qt](https://qt.io)).
+* It only has 1 dependency: Qt (no need to learn any other library).
 
 
 ## Where can I download YUMI?
