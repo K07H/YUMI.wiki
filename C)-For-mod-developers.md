@@ -15,6 +15,7 @@ _Note: If your mod does not have config files you don't need to create a "config
 <br><br>
 
 4) Optional: You can add a file called "ModName_version.txt" next to your mod's DLL to specify the mod version. For example if my main DLL is called "AwesomeMenuMod.dll" then I just need to write "1.7" inside a file called "AwesomeMenuMod_version.dll" (the DLL and the text file must be in the same folder).
+<br>
 
 5) Create a .zip archive of your mod folder _(with the example above the .zip archive would be called "MyMod.zip")_.
 <br>
