@@ -47,11 +47,11 @@ _If you are on Linux or MacOS or SteamOS, the executable is called "**YUMI-x86_6
 3. Drag-n-drop the mod zip file in the area.
 <br><br>
 
-## Is it required to have YUMI running in the background when playing a game?
+## Is it required to start YUMI before playing a game?
 No. YUMI is only needed when installing new mods or disabling/removing existing mods.<br>
 <br>
 
-## Is it required to start YUMI before playing a game?
+## Is it required to have YUMI running in the background when playing a game?
 No. YUMI is only needed when installing new mods or disabling/removing existing mods.<br>
 <br>
 
