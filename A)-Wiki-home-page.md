@@ -17,5 +17,5 @@ It supports Windows, Proton, Wine, and most Unix systems (Linux, MacOS, SteamOS,
 <br><br>
 
 
-## Please join the [YUMI Discord server](https://discord.gg/WDvjt7csWh) if you need help.
+# Please join the [YUMI Discord server](https://discord.gg/WDvjt7csWh) if you need help.
 <br><br>
