@@ -14,7 +14,7 @@ _Note: If your mod does not have config files you don't need to create a "config
 3) Optional: You can add a file called "mod_info.txt" and add the exact name of the game folder inside that file. This allows YUMI to automatically install the mod for that game instead of asking for which game it is made. _(For example if you are modding Sons of the Forest you add "Sons Of The Forest" without quotes inside "mod_info.txt")_
 <br><br>
 
-4) Optional: You can add a file called "ModName_version.txt" next to your mod's DLL to specify the mod version. For example if my main DLL is called "AwesomeMenuMod.dll" then I just need to write "1.7" inside a file called "AwesomeMenuMod_version.dll" (the DLL and the text file must be in the same folder).
+4) Optional: You can add a file called "ModName_version.txt" next to your mod's DLL to specify the mod version. For example if my main DLL is called "AwesomeMenuMod.dll" then I just need to write "1.7" (without quotes) inside a file called "AwesomeMenuMod_version.txt" (the DLL and the text file must be in the same folder).
 <br>
 
 5) Create a .zip archive of your mod folder _(with the example above the .zip archive would be called "MyMod.zip")_.
