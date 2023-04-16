@@ -41,9 +41,15 @@ _If you are on Windows or Proton or Wine, the executable is called "**YUMI.exe**
 _If you are on Linux or MacOS or SteamOS, the executable is called "**YUMI-x86_64.AppImage**"._<br>
 <br>
 
+## How do I add games in YUMI?
+1. Launch YUMI.
+2. Click on "YUMI" -> "Add a game".
+3. Select the game folder.
+<br><br>
+
 ## How do I add mods to my game?
-1. Add the game in YUMI if you did not already ("YUMI"->"Add a game").
-2. Select the game in YUMI's left menu and click on "Add a mod" button.
+1. Launch YUMI and select the game in the left menu.
+2. Click on "Add a mod" button.
 3. Drag-n-drop the mod zip file in the area.
 <br><br>
 
