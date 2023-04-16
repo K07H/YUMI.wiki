@@ -13,7 +13,7 @@
 * It's well maintained ([powered by Qt](https://qt.io)).
 * It only requires 1 dependency to compile: Qt (no need to learn any other library).
 
-
+<br>
 ## Where can I download YUMI?
 Here: https://github.com/K07H/YUMI/releases/latest <br>
 You can also get it here: https://modapi.survivetheforest.net/sotf/ <br>
