@@ -9,7 +9,7 @@ It supports Windows, Proton, Wine, and most Unix systems (Linux, MacOS, SteamOS,
 <br><br>
 
 **Current version:** 1.0.5<br>
-**Author:** OSubMarin <[contact@osubmarin.com](mailto:contact@osubmarin.com)><br>
+**Author:** OSubMarin <[contact@osubmarin.fr](mailto:contact@osubmarin.fr)><br>
 **Contributors:** Fuat (also known as K8)<br>
 **ModAPI Discord server:** [https://discord.gg/VAMuXyd](https://discord.gg/VAMuXyd)<br>
 **YUMI Discord server:** [https://discord.gg/WDvjt7csWh](https://discord.gg/WDvjt7csWh)<br>
